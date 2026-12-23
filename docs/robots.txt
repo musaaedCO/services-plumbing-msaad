@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://musaaedco.github.io/services-plumbing-msaad/sitemap.xml
