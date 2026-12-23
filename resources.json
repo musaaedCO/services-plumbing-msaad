@@ -1,0 +1,37 @@
+{
+  "topic": "خدمات السباكة لدى مساعد",
+  "slug": "services-plumbing-msaad",
+  "topics": [
+    "github-pages",
+    "ac-maintenance",
+    "plumbing",
+    "arabic",
+    "water-leak-detection",
+    "uae",
+    "static-site",
+    "pest-control",
+    "home-services",
+    "insulation",
+    "kitchen-design",
+    "hvac",
+    "rtl",
+    "riyadh",
+    "maintenance-checklist"
+  ],
+  "sections": [
+    "خدمات السباكة لدى مساعد",
+    "تصنيف أعمال الصيانة والتأسيس وتحديد عوامل التكلفة",
+    "خطوات الفحص الميداني ومعالجة الأعطال المائية",
+    "التحديات المناخية والأخطاء الشائعة في الشبكات وطرق معالجتها",
+    "الأسئلة الشائعة حول خدمات السباكة لدى مساعد",
+    "كيف تساهم خدمات السباكة لدى مساعد في كشف تسربات المياه دون تكسير الجدران؟",
+    "ما أبرز علامات حاجة شبكات الصرف الصحي إلى التسليك بالضغط العالي في الفلل والمباني؟",
+    "ما العوامل التي تحدد تكلفة إصلاح أو استبدال تمديدات السباكة في المنازل؟"
+  ],
+  "referenceUrl": "https://musaaed.com/sa/plumbing/",
+  "files": [
+    "README.md",
+    "CHECKLIST.md",
+    "resources.json"
+  ]
+}
